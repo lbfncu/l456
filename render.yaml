@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: ncu-rag-tutor
+    env: python
+    buildCommand: pip install -r ncu-rag-tutor/requirements.txt
+    startCommand: cd ncu-rag-tutor && python main.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12"
+    autoDeploy: true
